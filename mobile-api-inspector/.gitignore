@@ -1,0 +1,29 @@
+# Python / Node
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+.pytest_cache/
+frontend/test-results/
+frontend/playwright-report/
+frontend/tsconfig.tsbuildinfo
+
+# Local configuration and secrets
+.env
+
+# Captured traffic, databases, logs, settings, reports and the MITM CA (incl. private key).
+# Never commit these: they can contain personal data and the key can decrypt trusting devices' HTTPS.
+data/
+reports/
+*.db
+*.sqlite3
+*.jsonl
+*.pem
+*.p12
+*.cer
+*.crt
+*.key
+*.pfx
+
+.DS_Store
